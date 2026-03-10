@@ -1,5 +1,6 @@
 
-import './App.scss';
+// import './App.scss';
+// import './styles/main.scss';
 import { useState } from 'react';
 import Navbar from './components/Navbar';
 import MobileMenu from './components/MobileMenu';
@@ -28,4 +29,4 @@ function App() {
   );
 }
 
-// export default App;
+export default App;
